@@ -46,4 +46,26 @@ npx expo start --clear
 
 ---
 
+
+
 > 📱 Once started, install [Expo Go](https://expo.dev/go) on your phone and scan the QR code shown in the terminal.
+
+
+## 👥 Roles
+
+| Role | Permissions |
+|------|-------------|
+| **Admin** | View all listings, delete any post, see all users |
+| **Seller** | Create listings, manage own posts |
+| **Buyer** | Browse, save listings, contact sellers |
+
+---
+
+## 🔑 Demo Credentials
+
+| Role | Email | Password |
+|------|-------|----------|
+| Admin | admin@sheepmarket.com | admin123 |
+| Seller | ahmed@seller.com | 123456 |
+| Seller | seller@gmail.com | seller123 |
+| Buyer | buyer@gmail.com | buyer123 |
