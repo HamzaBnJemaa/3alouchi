@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "3alouchi",
+    "slug": "3alouchi",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "android": {
+      "softwareKeyboardLayoutMode": "resize"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Access photos to add sheep images.",
+          "cameraPermission": "Access camera to take sheep photos."
+        }
+      ],
+      "expo-font"
+    ]
+  }
+}
